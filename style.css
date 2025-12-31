@@ -1,0 +1,391 @@
+/* RESET */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:'Poppins',sans-serif; color:#333A2F; background:#EBEDDF;}
+
+/* PARTICLE CANVAS */
+#particle-canvas {position:fixed; top:0; left:0; width:100%; height:100%; z-index:-1;}
+
+/* HERO */
+.hero {min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:80px;}
+.name {font-family:'Playfair Display', serif; font-size:6rem; background:linear-gradient(90deg,#333A2F,#A5C9CA); -webkit-background-clip:text; -webkit-text-fill-color:transparent; animation:fadeUp 1.2s ease forwards;}
+.roles {margin-top:20px; font-size:1.3rem; max-width:900px;}
+
+/* ABOUT SECTION */
+.about {
+  padding: 120px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #EBEDDF; /* Tea Green background */
+  color: #333A2F; /* Moss text */
+  position: relative;
+}
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  gap: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+/* About Text */
+.about-text {
+  flex: 1 1 500px;
+  animation: fadeInLeft 1s ease forwards;
+}
+
+.about-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: #333A2F; /* moss for heading */
+}
+
+.about-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #D9BF77; /* soft gold accent */
+}
+
+.about-text p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #333A2F; /* moss for paragraph */
+}
+
+.btn-contact {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #333A2F; /* moss button */
+  color: #EBEDDF; /* tea green text */
+  font-weight: 500;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.4s ease;
+}
+
+.btn-contact:hover {
+  background: #D9BF77; /* gold hover */
+  color: #333A2F;
+  transform: translateY(-3px);
+}
+
+/* About Image */
+.about-image {
+  flex: 1 1 400px;
+  display: flex;
+  justify-content: center;
+  animation: fadeInRight 1s ease forwards;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 25px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.05) rotate(1deg);
+  box-shadow: 0 35px 80px rgba(0,0,0,0.25);
+}
+
+/* Animations */
+@keyframes fadeInLeft {
+  0% { opacity: 0; transform: translateX(-50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  0% { opacity: 0; transform: translateX(50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* WORK SECTION */
+.work {
+  position: relative;
+  padding: 120px 20px;
+  overflow: hidden;
+  background: #EBEDDF; /* Tea Green base */
+  text-align: center;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  margin-bottom: 60px;
+  color: #333A2F; /* Moss */
+}
+
+/* WORK CARDS */
+.work-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  position: relative;
+  z-index: 2;
+}
+
+/* WORK ITEM */
+.work-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.work-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.work-image {
+  flex: 1 1 400px;
+  max-width: 450px;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.work-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.work-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 35px 80px rgba(0,0,0,0.25);
+}
+
+.work-content {
+  flex: 1 1 400px;
+  text-align: left;
+  animation: fadeInRight 1s ease forwards;
+}
+
+.work-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #333A2F;
+  margin-bottom: 20px;
+}
+
+.work-content p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  color: #333A2F;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Fade-in animations */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInRight {
+  0% { opacity: 0; transform: translateX(30px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* Canvas background */
+#work-bg {
+  position: absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  z-index:1;
+}
+
+
+
+
+
+/* GRAPH */
+.graph {padding:80px; text-align:center;}
+.graph-container {max-width:600px; margin:0 auto; background:rgba(51,58,47,0.05); padding:30px; border-radius:20px; box-shadow:0 25px 60px rgba(0,0,0,0.1);}
+.graph-bar {background:rgba(51,58,47,0.2); border-radius:30px; overflow:hidden; margin-bottom:10px;}
+.graph-bar span {display:block; height:40px; background:#333A2F; width:0%; line-height:40px; color:#EBEDDF; font-weight:bold; border-radius:30px; transition: width 2s ease;}
+
+/* CONTACT SECTION */
+.contact {
+  padding: 100px 20px;
+  background: #EBEDDF; /* Tea Green base */
+  color: #333A2F; /* Moss text */
+  text-align: center;
+  position: relative;
+}
+
+.contact h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+  color: #333A2F;
+}
+
+.contact-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.contact-card {
+  background: #F0E5D8; /* lighter complement */
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.08);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  width: 280px;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 35px 80px rgba(0,0,0,0.15);
+}
+
+.contact-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #C84B31; /* accent color */
+}
+
+.contact-card a {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  color: #333A2F;
+  text-decoration: none;
+  transition: color 0.3s ease, font-weight 0.3s ease;
+}
+
+.contact-card a:hover {
+  color: #D9BF77; /* gold highlight on hover */
+  font-weight: 600;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {from{opacity:0; transform:translateY(40px);} to{opacity:1; transform:translateY(0);}}
+
+/* STICKY HEADER */
+#sticky-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: rgba(235,237,223,0.9); /* Tea Green overlay */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  transform: scale(0);
+  transform-origin: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+#sticky-header.active {
+  transform: scale(1);
+}
+
+.sticky-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #333A2F; /* Moss */
+}
+
+.campaign-video {
+  padding: 80px 20px;
+  background: #EBEDDF; /* Tea Green background */
+  color: #333A2F; /* Moss text */
+  text-align: center;
+}
+
+.campaign-video h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.video-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.video-container video {
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+.video-details {
+  max-width: 400px;
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+}
+
+.video-details p {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.campaign-video {
+  padding: 80px 20px;
+  background: #EBEDDF; /* Tea Green background */
+  color: #333A2F; /* Moss text */
+  text-align: center;
+}
+
+.campaign-video h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.video-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.video-container video {
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+.video-details {
+  max-width: 400px;
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+}
+
+.video-details h3 {
+  margin-top: 20px;
+  color: #D9BF77; /* Gold accent for headings */
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.video-details p {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
